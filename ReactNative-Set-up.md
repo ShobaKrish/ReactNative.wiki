@@ -10,3 +10,6 @@ https://developer.android.com/studio
 
 Android studio set up :
 https://docs.expo.io/versions/latest/workflow/android-studio-emulator/
+
+Andoid stdio for windows:
+https://www.javaworld.com/article/3095406/android-studio-for-beginners-part-1-installation-and-setup.html	
