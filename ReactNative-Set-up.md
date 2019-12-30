@@ -20,3 +20,14 @@ https://facebook.github.io/react-native/docs/getting-started
 
 Expo cli install steps:
 https://matwrites.com/get-started-react-native-expo-minutes/
+
+forum:issue  installing  expo cli
+https://stackoverflow.com/questions/58877392/issue-installing-react-native-expo-with-npm-install-g-expo-cli
+https://github.com/expo/expo-cli/issues/1353
+
+npm i -g expo-cli@3.5.0
+expo install -g expo-cli@3.5.0
+
+I have downgrade my node version from 13to 12.9
+@wodin i got it ,i am using 3.11.2 expo cli version
+npm install --global --production windows-build-tools 
