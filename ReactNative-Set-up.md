@@ -16,3 +16,7 @@ https://www.javaworld.com/article/3095406/android-studio-for-beginners-part-1-in
 
 Expo CLI/ React native CLI
 https://facebook.github.io/react-native/docs/getting-started
+
+
+Expo cli install steps:
+https://matwrites.com/get-started-react-native-expo-minutes/
