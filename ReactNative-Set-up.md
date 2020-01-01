@@ -14,7 +14,7 @@ https://docs.expo.io/versions/latest/workflow/android-studio-emulator/
 Andoid stdio for windows:
 https://www.javaworld.com/article/3095406/android-studio-for-beginners-part-1-installation-and-setup.html	
 
-Expo CLI/ React native CLI
+Expo CLI/ React native CLI install steps:
 https://facebook.github.io/react-native/docs/getting-started
 
 
@@ -31,3 +31,14 @@ expo install -g expo-cli@3.5.0
 I have downgrade my node version from 13to 12.9
 @wodin i got it ,i am using 3.11.2 expo cli version
 npm install --global --production windows-build-tools 
+
+
+
+Steps for setup:
+1. Install npm , node 
+2. Install expo cli  follow the link under "Expo cli install steps:" and https://facebook.github.io/react-native/docs/getting-started
+3.Create ur own app and Run development server in windows and connect to mobile using QR scan code to test UI
+expo init AwesomeProject
+cd AwesomeProject
+npm start # you can also use: expo start
+4.
