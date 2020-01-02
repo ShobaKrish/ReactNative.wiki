@@ -1,6 +1,9 @@
 Ref: https://firebase.googleblog.com/2016/01/the-beginners-guide-to-react-native-and_84.html
 
 
+Ref for angular School Questions proj 👍 
+https://stackblitz.com/edit/routing-between-modules?file=src%2Fapp%2Fmodules%2Fquestion%2Fquestion.module.ts 
+
 Set up for windows os 
 Ref:https://codeburst.io/setting-up-development-environment-using-react-native-on-windows-dd240e69f776
 
