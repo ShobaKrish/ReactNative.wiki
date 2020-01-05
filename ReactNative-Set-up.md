@@ -45,4 +45,8 @@ Steps for setup:
 - expo init AwesomeProject
 - cd AwesomeProject
 - npm start # you can also use: expo start
-4.
+4. for Phone no auth using Firebase
+https://firebase.google.com/docs/auth/web/phone-auth
+
+- Create new project in Firebase
+  
