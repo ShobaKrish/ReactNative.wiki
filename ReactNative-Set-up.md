@@ -46,7 +46,11 @@ Steps for setup:
 - cd AwesomeProject
 - npm start # you can also use: expo start
 4. for Phone no auth using Firebase
+-Connect Firebase app with react native
+- Then configure and Authenticate  using phone no
 https://firebase.google.com/docs/auth/web/phone-auth
 
 - Create new project in Firebase
+- install firebase using the following command
+- npm install --save react-native-firebase 
   
