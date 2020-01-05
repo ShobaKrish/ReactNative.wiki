@@ -41,7 +41,8 @@ Steps for setup:
 1. Install npm , node 
 2. Install expo cli  follow the link under "Expo cli install steps:" and https://facebook.github.io/react-native/docs/getting-started
 3.Create ur own app and Run development server in windows and connect to mobile using QR scan code to test UI
-expo init AwesomeProject
-cd AwesomeProject
-npm start # you can also use: expo start
+
+- expo init AwesomeProject
+- cd AwesomeProject
+- npm start # you can also use: expo start
 4.
