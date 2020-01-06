@@ -51,6 +51,8 @@ Steps for setup:
 https://firebase.google.com/docs/auth/web/phone-auth
 
 - Create new project in Firebase
+- Firebase set up :   https://rnfirebase.io/docs/v5.x.x/installation/initial-setup
+- for newer version : https://invertase.io/oss/react-native-firebase/quick-start/create-firebase-project
 - install firebase using the following command
 - npm install --save react-native-firebase 
   
