@@ -54,3 +54,5 @@ https://firebase.google.com/docs/auth/web/phone-auth
 - install firebase using the following command
 - npm install --save react-native-firebase 
   
+5. Expo using firebase for Facebook auth
+https://hackernoon.com/firebase-auth-using-facebook-log-in-on-expo-react-native-2c9f1aaf26b7
