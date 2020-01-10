@@ -51,8 +51,6 @@ Steps for setup:
 https://firebase.google.com/docs/auth/web/phone-auth
 
 - Create new project in Firebase
-- Firebase set up :   https://rnfirebase.io/docs/v5.x.x/installation/initial-setup
-- for newer version : https://invertase.io/oss/react-native-firebase/quick-start/create-firebase-project
 - install firebase using the following command
 - npm install --save react-native-firebase 
   
@@ -63,5 +61,5 @@ https://hackernoon.com/firebase-auth-using-facebook-log-in-on-expo-react-native-
 - https://github.com/thareekanvar/react-native-firebase-phone-auth
 - https://medium.com/@thareekanvar/how-to-add-firebase-phone-number-authentication-in-expo-react-native-65645a641ce4
 
-7. online editor
-https://snack.expo.io/
+7.Phone auth in react native
+https://rnfirebase.io/docs/v5.x.x/auth/phone-auth
